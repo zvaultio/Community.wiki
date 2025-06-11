@@ -36,4 +36,6 @@ Zettabyte File System (ZFS) file system.
 
 # Wiki Index
 
-* [[Migrating from TrueNAS CORE 13.0‐U6.7 to zVault 13.3]]
+* [[zVault Installation]] - A guide for new installs.
+* [[Migrating from TrueNAS CORE 13.0‐U6.7 to zVault 13.3]] - A guide for updates from TrueNAS
+
